@@ -1,9 +1,10 @@
-# Ludoking Landing Page Clone
-![Ludoking Landing Page Logo](https://github.com/AbinandhMJ/LudoKing/assets/99226172/596defa1-5ea8-41dd-8b9d-1e78305a410c)
+# ☕ Ludo
+
+![☕ Ludo logo](assets/images/abid-ludo-icon.svg)
 
 ## Overview
 
-This repository contains the source code for a Ludoking Landing Pageclone, a web-based multiplayer board game inspired by the popular Ludo game. The project aims to replicate the core gameplay and features of Ludoking while allowing for customization and extensibility.
+This repository contains a customized Ludo landing page based on the original open-source project. Branding has been changed to **☕ Ludo**, developed by **Abid Sherani**.
 
 ## Features
 
@@ -20,7 +21,7 @@ This repository contains the source code for a Ludoking Landing Pageclone, a web
 
 Follow these steps to set up and run the Ludoking clone locally:
 
-1. Clone the repository: `git clone https://github.com/AbinandhMJ/LudoKing.git`
+1. Clone the repository: `git clone https://github.com/abidsheraniabro-design/LudoKing.git`
 2. Open the `index.html` file in your preferred web browser.
 
 ## Collaboration Guidelines
@@ -33,7 +34,7 @@ This project is a collaborative effort with six members. To ensure smooth collab
 
 ## Acknowledgments
 
-- The Ludoking team for the inspiration.
-- Contributors who have helped enhance the project.
+- The original repository contributors for the starting point.
+- Abid Sherani for the customized branding and packaging.
 
-Feel free to explore the code and contribute to making this Ludoking clone even better!
+Feel free to explore the code and contribute to making ☕ Ludo even better!
